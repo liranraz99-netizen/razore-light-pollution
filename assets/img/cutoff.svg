@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img"><title>השוואה בין פנס שמפזר אור לשמיים לבין פנס מסוכך שמכוון את האור למטה</title><rect width="640" height="360" rx="22" fill="#E9EDF6"/>
+<rect x="0" y="0" width="640" height="200" rx="22" fill="#1F2F5A"/><g fill="#fff"><circle cx="60" cy="40" r="2"/><circle cx="140" cy="70" r="2"/><circle cx="250" cy="30" r="2"/><circle cx="380" cy="55" r="2"/><circle cx="470" cy="35" r="2"/><circle cx="560" cy="80" r="2"/><circle cx="600" cy="30" r="2"/><circle cx="320" cy="90" r="2"/></g>
+<rect x="150" y="120" width="8" height="200" fill="#121C3A"/><circle cx="154" cy="118" r="18" fill="#E8B04B"/><g stroke="#E8B04B" stroke-width="4" opacity=".7"><line x1="154" y1="118" x2="80" y2="40"/><line x1="154" y1="118" x2="230" y2="40"/><line x1="154" y1="118" x2="60" y2="130"/><line x1="154" y1="118" x2="250" y2="130"/></g>
+<rect x="470" y="120" width="8" height="200" fill="#121C3A"/><path d="M440 112 h68 l-10 14 h-48z" fill="#121C3A"/><polygon points="452,126 496,126 560,320 388,320" fill="#E8B04B" opacity=".45"/>
+<line x1="20" y1="320" x2="620" y2="320" stroke="#121C3A" stroke-width="3"/></svg>
