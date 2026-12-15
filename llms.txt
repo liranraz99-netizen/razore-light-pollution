@@ -5,37 +5,37 @@
 האתר שייך לקבוצת רזאור · ויטל הררי (רזאור הנדסה וייעוץ בע״מ). הליווי המקצועי בהובלת ד״ר לירן רז.
 טלפון: 03-6022210 · דוא״ל: info@razore.co.il
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-light-pollution/): בדיקת זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות ותאורה ליד חופים, לפי המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
+- [דף הבית](https://light-pollution-israel.com/): בדיקת זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות ותאורה ליד חופים, לפי המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
 
 ## עמודים עיקריים
 
-- [דף הבית](https://liranraz99-netizen.github.io/razore-light-pollution/index.html): בדיקת זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות ותאורה ליד חופים, לפי המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
-- [כל השירותים](https://liranraz99-netizen.github.io/razore-light-pollution/services.html): שירותי זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות, קוד אקולוגי, חופים ואתרי בנייה.
-- [מדידת זליגת אור](https://liranraz99-netizen.github.io/razore-light-pollution/service-light-trespass.html): מדידת זליגת אור לחלון או לחזית: לוקס בערב ובלילה, זיהוי המקור והשוואה לערכי המסמך של המשרד להגנת הסביבה לפי סיווג E1 עד E4.
-- [בקרת תכנון תאורת חוץ](https://liranraz99-netizen.github.io/razore-light-pollution/service-design-review.html): בקרת תוכנית תאורת חוץ: סיווג E1 עד E4, גופי Full Cut Off, גוון חם, עוצמה מינימלית, ניהול שעות ובדיקת זליגה לשכנים, לפי מסמך המשרד להגנת הסביבה.
-- [שילוט מואר ומסכי LED](https://liranraz99-netizen.github.io/razore-light-pollution/service-signage.html): בדיקת שלטים מוארים ומסכי LED: שעות כיבוי, עמעום בערב ובלילה, שינוי הארת הסביבה, זליגה לבתים וסינוור, לפי מסמך המשרד להגנת הסביבה.
-- [מדיניות תאורה לרשות](https://liranraz99-netizen.github.io/razore-light-pollution/service-municipal-policy.html): ליווי רשות מקומית: סיווג שטח הרשות לאזורי רגישות E1 עד E4, הנחיות מרחביות, דרישות להיתרים ואמות מידה לרכש תאורת רחוב.
-- [תאורה ליד טבע וחופים](https://liranraz99-netizen.github.io/razore-light-pollution/service-ecology-coast.html): בדיקת תאורה לפרויקט ליד שטח פתוח, נחל או חוף: סיווג E1, הקוד האקולוגי של המשרד, הנחיות לתאורה ידידותית בחופים ותכנון שמצמצם השפעה.
-- [תאורת אתר בנייה](https://liranraz99-netizen.github.io/razore-light-pollution/service-construction.html): תכנון ובדיקה של תאורת אתר בנייה: כיוון, גובה, שעות וזליגה לבתים הסמוכים, לפי הנחיות המשרד למניעת מפגעים מאתרי בנייה.
-- [סינוור מגופי תאורה](https://liranraz99-netizen.github.io/razore-light-pollution/service-glare.html): בדיקת סינוור מתאורת חוץ: פנסים, זרקורים ושלטים. לסינוור מחזיתות ומפאנלים סולאריים, קישור לאתר בדיקת הסינוור של קבוצת רזאור.
-- [פרק תאורה למסמך סביבתי](https://liranraz99-netizen.github.io/razore-light-pollution/service-env-chapter.html): פרק תאורה וזיהום אור לתוכנית, לתסקיר או למסמך סביבתי: סיווג, עקרונות תכנון, זליגה, שילוט והוראות מוצעות לתוכנית.
-- [כל החקיקה וההנחיות](https://liranraz99-netizen.github.io/razore-light-pollution/regulations.html): הנחיות לזיהום אור: עמוד המשרד, דרישות תכנוניות 2025, זליגה לשכן, ת״י 12464, שילוט, קוד אקולוגי, חופים ואתרי בנייה.
-- [כללי התכנון של המשרד](https://liranraz99-netizen.github.io/razore-light-pollution/reg-moep-guidance.html): מה המשרד להגנת הסביבה ממליץ לתאורת חוץ: להאיר רק היכן שנדרש ובמינימום, למנוע זליגה, לתזמן שעות ולמנוע סינוור, וגוון אור חם.
-- [דרישות תכנוניות במרחב העירוני](https://liranraz99-netizen.github.io/razore-light-pollution/reg-urban-requirements.html): עיקרי המסמך של המשרד להגנת הסביבה ממרץ 2025: סיווג E1 עד E4, עקרונות תכנון, זליגה לנכס שכן, תאורה דקורטיבית, שילוט וגופי Full Cut Off.
-- [זליגה לנכס שכן](https://liranraz99-netizen.github.io/razore-light-pollution/reg-trespass-limits.html): ערכי עוצמת הארה מרביים על חזית נכס שכן לפי סיווג E1 עד E4, בערב ואחרי 23:00, כפי שמופיעים במסמך המשרד להגנת הסביבה.
-- [ת״י 12464](https://liranraz99-netizen.github.io/razore-light-pollution/reg-12464.html): מה ת״י 12464 קובע לתאורת חוץ: עוצמה ממוצעת, אחידות, בהיקות ומסירת צבע לפי שימוש, ואיך המשרד ממליץ להגביל את המקסימום.
-- [שילוט ומסכים](https://liranraz99-netizen.github.io/razore-light-pollution/reg-signage.html): המלצות המשרד להגנת הסביבה לשילוט מואר: שעות כיבוי, הארה מבפנים, 20% שינוי מקסימלי, עמעום 90% והגבלות על שלטים מהבהבים ומבוססי לייזר.
-- [הקוד האקולוגי](https://liranraz99-netizen.github.io/razore-light-pollution/reg-ecological-code.html): הקוד האקולוגי של המשרד להגנת הסביבה והקשר שלו לתאורה: שטחים רגישים, מסדרונות אקולוגיים ותכנון שמצמצם זליגה.
-- [תאורה בחופים](https://liranraz99-netizen.github.io/razore-light-pollution/reg-coastal.html): הנחיות המשרד להגנת הסביבה לתאורה ידידותית בחופים, ולמה חופים מסווגים כאזור רגיש לתאורה.
-- [אתרי בנייה](https://liranraz99-netizen.github.io/razore-light-pollution/reg-construction.html): הנחיות המשרד להגנת הסביבה למניעת מפגעים מאתרי בנייה, ובהן דרישה שלא תהיה זליגת אור מהאתר.
-- [מאמרים](https://liranraz99-netizen.github.io/razore-light-pollution/articles.html): מאמרים על זיהום אור: אור פולשני, גוון, מסכי LED, תאורת רחוב, טבע, סינוור והארת רקיע.
-- [ערים](https://liranraz99-netizen.github.io/razore-light-pollution/cities.html): בדיקת זיהום אור ותאורת חוץ בערים בישראל: תל אביב, חיפה, אילת, נתניה, באר שבע ועוד.
-- [שאלות ותשובות](https://liranraz99-netizen.github.io/razore-light-pollution/faq.html): שאלות ותשובות על זיהום אור: חובה חוקית, לוקס לשכן, E1 עד E4, שלטים, גוון, Full Cut Off, חופים ואתרי בנייה.
-- [אודות](https://liranraz99-netizen.github.io/razore-light-pollution/expert.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
-- [הצעת מחיר](https://liranraz99-netizen.github.io/razore-light-pollution/contact.html): פנייה לרזאור הנדסה וייעוץ: רזאור · זיהום אור ותאורת חוץ. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
+- [דף הבית](https://light-pollution-israel.com/index.html): בדיקת זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות ותאורה ליד חופים, לפי המשרד להגנת הסביבה. בפיקוח ד״ר לירן רז, 03-6022210.
+- [כל השירותים](https://light-pollution-israel.com/services.html): שירותי זיהום אור: מדידת זליגת אור, בקרת תכנון תאורת חוץ, שילוט ומסכי LED, מדיניות לרשות, קוד אקולוגי, חופים ואתרי בנייה.
+- [מדידת זליגת אור](https://light-pollution-israel.com/service-light-trespass.html): מדידת זליגת אור לחלון או לחזית: לוקס בערב ובלילה, זיהוי המקור והשוואה לערכי המסמך של המשרד להגנת הסביבה לפי סיווג E1 עד E4.
+- [בקרת תכנון תאורת חוץ](https://light-pollution-israel.com/service-design-review.html): בקרת תוכנית תאורת חוץ: סיווג E1 עד E4, גופי Full Cut Off, גוון חם, עוצמה מינימלית, ניהול שעות ובדיקת זליגה לשכנים, לפי מסמך המשרד להגנת הסביבה.
+- [שילוט מואר ומסכי LED](https://light-pollution-israel.com/service-signage.html): בדיקת שלטים מוארים ומסכי LED: שעות כיבוי, עמעום בערב ובלילה, שינוי הארת הסביבה, זליגה לבתים וסינוור, לפי מסמך המשרד להגנת הסביבה.
+- [מדיניות תאורה לרשות](https://light-pollution-israel.com/service-municipal-policy.html): ליווי רשות מקומית: סיווג שטח הרשות לאזורי רגישות E1 עד E4, הנחיות מרחביות, דרישות להיתרים ואמות מידה לרכש תאורת רחוב.
+- [תאורה ליד טבע וחופים](https://light-pollution-israel.com/service-ecology-coast.html): בדיקת תאורה לפרויקט ליד שטח פתוח, נחל או חוף: סיווג E1, הקוד האקולוגי של המשרד, הנחיות לתאורה ידידותית בחופים ותכנון שמצמצם השפעה.
+- [תאורת אתר בנייה](https://light-pollution-israel.com/service-construction.html): תכנון ובדיקה של תאורת אתר בנייה: כיוון, גובה, שעות וזליגה לבתים הסמוכים, לפי הנחיות המשרד למניעת מפגעים מאתרי בנייה.
+- [סינוור מגופי תאורה](https://light-pollution-israel.com/service-glare.html): בדיקת סינוור מתאורת חוץ: פנסים, זרקורים ושלטים. לסינוור מחזיתות ומפאנלים סולאריים, קישור לאתר בדיקת הסינוור של קבוצת רזאור.
+- [פרק תאורה למסמך סביבתי](https://light-pollution-israel.com/service-env-chapter.html): פרק תאורה וזיהום אור לתוכנית, לתסקיר או למסמך סביבתי: סיווג, עקרונות תכנון, זליגה, שילוט והוראות מוצעות לתוכנית.
+- [כל החקיקה וההנחיות](https://light-pollution-israel.com/regulations.html): הנחיות לזיהום אור: עמוד המשרד, דרישות תכנוניות 2025, זליגה לשכן, ת״י 12464, שילוט, קוד אקולוגי, חופים ואתרי בנייה.
+- [כללי התכנון של המשרד](https://light-pollution-israel.com/reg-moep-guidance.html): מה המשרד להגנת הסביבה ממליץ לתאורת חוץ: להאיר רק היכן שנדרש ובמינימום, למנוע זליגה, לתזמן שעות ולמנוע סינוור, וגוון אור חם.
+- [דרישות תכנוניות במרחב העירוני](https://light-pollution-israel.com/reg-urban-requirements.html): עיקרי המסמך של המשרד להגנת הסביבה ממרץ 2025: סיווג E1 עד E4, עקרונות תכנון, זליגה לנכס שכן, תאורה דקורטיבית, שילוט וגופי Full Cut Off.
+- [זליגה לנכס שכן](https://light-pollution-israel.com/reg-trespass-limits.html): ערכי עוצמת הארה מרביים על חזית נכס שכן לפי סיווג E1 עד E4, בערב ואחרי 23:00, כפי שמופיעים במסמך המשרד להגנת הסביבה.
+- [ת״י 12464](https://light-pollution-israel.com/reg-12464.html): מה ת״י 12464 קובע לתאורת חוץ: עוצמה ממוצעת, אחידות, בהיקות ומסירת צבע לפי שימוש, ואיך המשרד ממליץ להגביל את המקסימום.
+- [שילוט ומסכים](https://light-pollution-israel.com/reg-signage.html): המלצות המשרד להגנת הסביבה לשילוט מואר: שעות כיבוי, הארה מבפנים, 20% שינוי מקסימלי, עמעום 90% והגבלות על שלטים מהבהבים ומבוססי לייזר.
+- [הקוד האקולוגי](https://light-pollution-israel.com/reg-ecological-code.html): הקוד האקולוגי של המשרד להגנת הסביבה והקשר שלו לתאורה: שטחים רגישים, מסדרונות אקולוגיים ותכנון שמצמצם זליגה.
+- [תאורה בחופים](https://light-pollution-israel.com/reg-coastal.html): הנחיות המשרד להגנת הסביבה לתאורה ידידותית בחופים, ולמה חופים מסווגים כאזור רגיש לתאורה.
+- [אתרי בנייה](https://light-pollution-israel.com/reg-construction.html): הנחיות המשרד להגנת הסביבה למניעת מפגעים מאתרי בנייה, ובהן דרישה שלא תהיה זליגת אור מהאתר.
+- [מאמרים](https://light-pollution-israel.com/articles.html): מאמרים על זיהום אור: אור פולשני, גוון, מסכי LED, תאורת רחוב, טבע, סינוור והארת רקיע.
+- [ערים](https://light-pollution-israel.com/cities.html): בדיקת זיהום אור ותאורת חוץ בערים בישראל: תל אביב, חיפה, אילת, נתניה, באר שבע ועוד.
+- [שאלות ותשובות](https://light-pollution-israel.com/faq.html): שאלות ותשובות על זיהום אור: חובה חוקית, לוקס לשכן, E1 עד E4, שלטים, גוון, Full Cut Off, חופים ואתרי בנייה.
+- [אודות](https://light-pollution-israel.com/expert.html): ד״ר לירן רז וקבוצת רזאור הנדסה וייעוץ: ליווי מקצועי מול רשויות, מחקר שפורסם בביקורת עמיתים.
+- [הצעת מחיר](https://light-pollution-israel.com/contact.html): פנייה לרזאור הנדסה וייעוץ: רזאור · זיהום אור ותאורת חוץ. הצעת מחיר במענה מהיר בימי העבודה, טלפון 03-6022210.
 
 ## מידע נוסף
 
-- [מפת האתר](https://liranraz99-netizen.github.io/razore-light-pollution/sitemap.xml)
-- [הצהרת נגישות](https://liranraz99-netizen.github.io/razore-light-pollution/accessibility.html)
-- [מדיניות פרטיות](https://liranraz99-netizen.github.io/razore-light-pollution/privacy.html)
+- [מפת האתר](https://light-pollution-israel.com/sitemap.xml)
+- [הצהרת נגישות](https://light-pollution-israel.com/accessibility.html)
+- [מדיניות פרטיות](https://light-pollution-israel.com/privacy.html)
